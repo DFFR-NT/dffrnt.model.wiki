@@ -16,6 +16,6 @@ Welcome to the dffrnt.model wiki!
 
 <dl>
 <dt><a href="wiki/SQL">SQL</a></dt>
-<dd><p>A collection of <code>SQL</code> .</p>
+<dd><p>A collection of useful <code>SQL</code>-related <code>functions</code>.</p>
 </dd>
 </dl>
