@@ -31,7 +31,7 @@ Creates a new `MySQL` Connection Pool.
     * [.keepAlive()](#Connection+keepAlive)
     * [.acquire(success, failure)](#Connection+acquire)
     * [.finish()](#Connection+finish)
-    * [.log(message, err)](#Connection+log)
+    * [.log(message, [err])](#Connection+log)
 
 <a name="new_Connection_new"></a>
 
@@ -42,11 +42,11 @@ Instantiates a new `Connection` object. It can be configured in the following wa
 * If neither are found, `Connection` assumes the **local** `mysql` database on your `server`.
 
 
-| Param | Type | Attributes | Description |
-| --- | :---: | :---: | --- |
-| settings | `object` | `<optional>` | The `database` & `pool` settings. |
-| settings.Config | [`DBConfig`](#DBConfig) | `<optional>` | The `global` database settings (used for all `pool` servers). |
-| settings.Pool | [`Array.<DBServer>`](#DBServer) | `<optional>` | A collection of settings that are specific to each `server` in the `pool`. |
+| Param | Type | Description |
+| --- | :---: | --- |
+| settings <sup>opt</sup> | `object` | The `database` & `pool` settings. |
+| settings.Config <sup>opt</sup> | [`DBConfig`](#DBConfig) | The `global` database settings (used for all `pool` servers). |
+| settings.Pool <sup>opt</sup> | [`Array.<DBServer>`](#DBServer) | A collection of settings that are specific to each `server` in the `pool`. |
 
 <a name="Connection+init"></a>
 
@@ -86,7 +86,7 @@ Closes the `database` connection.
 **Kind**: instance method of [`Connection`](#Connection)  
 <a name="Connection+log"></a>
 
-### connection.log(message, err)
+### connection.log(message, [err])
 Sends out `database` logs.
 
 **Kind**: instance method of [`Connection`](#Connection)  
@@ -94,7 +94,7 @@ Sends out `database` logs.
 | Param | Type | Description |
 | --- | :---: | --- |
 | message | `string` | On `success`; message is displayed _as-is_. On `error` it's used as a `sprintf`_-style_ template for `err.message`. |
-| err | `object` | An `error` object; if applicable. |
+| err <sup>opt</sup> | `object` | An `error` object; if applicable. |
 
 ***
 
@@ -108,15 +108,15 @@ Describes the `global` database `settings`.`Config` object (used for all `pool` 
 **Kind**: global typedef  
 **Properties**
 
-| Name | Type | Attributes |Default | Description |
-| --- | :---: | :---: | --- | --- |
-| database | `string` | `<optional>` |`"mysql"` | The name of the `database`. |
-| user | `string` | `<optional>` |`"root"` | Your **MySQL** `username`. |
-| password | `string` | `<optional>` |`""` | The `password` for the sepcified DB `user`. |
-| connectionLimit | `number` | `<optional>` |`100` | The maximum amount of `connections` that can be created. |
-| multipleStatements | `boolean` | `<optional>` |`false` | If `true`, will allow multiple `statements` in one `query`. |
-| debug | `boolean` | `<optional>` |`false` | If `true`, will print detailed `logs` to the console. |
-| keepAlive | `number` | `<optional>` |`300000` | The interval (_in ms_) at which a `ping` will be sent to the `database`. |
+| Name | Type | Default | Description |
+| --- | :---: | --- | --- |
+| database <sup>opt</sup> | `string` |`"mysql"` | The name of the `database`. |
+| user <sup>opt</sup> | `string` |`"root"` | Your **MySQL** `username`. |
+| password <sup>opt</sup> | `string` |`""` | The `password` for the sepcified DB `user`. |
+| connectionLimit <sup>opt</sup> | `number` |`100` | The maximum amount of `connections` that can be created. |
+| multipleStatements <sup>opt</sup> | `boolean` |`false` | If `true`, will allow multiple `statements` in one `query`. |
+| debug <sup>opt</sup> | `boolean` |`false` | If `true`, will print detailed `logs` to the console. |
+| keepAlive <sup>opt</sup> | `number` |`300000` | The interval (_in ms_) at which a `ping` will be sent to the `database`. |
 
 <a name="DBServer"></a>
 
@@ -126,11 +126,11 @@ Describes the connection info for a DB Pool `server` specified in `settings`.`Po
 **Kind**: global typedef  
 **Properties**
 
-| Name | Type | Attributes |Default | Description |
-| --- | :---: | :---: | --- | --- |
-| host | `string` | `<optional>` | `"0.0.0.0"` | The `address` of the sepcified DB `server`. |
-| user | `string` | `<optional>` | `"root"` | The `username` for the sepcified DB `user`. |
-| password | `string` | `<optional>` | `""` | The `password` for the sepcified DB `user`. |
+| Name | Type | Default | Description |
+| --- | :---: | --- | --- |
+| host <sup>opt</sup> | `string` | `"0.0.0.0"` | The `address` of the sepcified DB `server`. |
+| user <sup>opt</sup> | `string` | `"root"` | The `username` for the sepcified DB `user`. |
+| password <sup>opt</sup> | `string` | `""` | The `password` for the sepcified DB `user`. |
 
 <a name="CBsuccess"></a>
 
