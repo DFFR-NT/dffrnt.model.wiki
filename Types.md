@@ -122,10 +122,10 @@ An object used to filter a delimited string based on a `RegExp` pattern.
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| [split] | <code>string</code> | <code>&quot;\&quot;,\&quot;&quot;</code> | The character(s) the string is delimited with |
+| [split] | <code>string</code> | <code>&quot;','&quot;</code> | The character(s) the string is delimited with |
 | [match] | <code>RegExp</code> | <code>&quot;/.*\/g&quot;</code> | The `RegExp` pattern to filter the strings |
 | [equals] | <code>boolean</code> | <code>true</code> | If `false`, returns non-matching strings |
-| [join] | <code>string</code> | <code>&quot;\&quot;,\&quot;&quot;</code> | The character(s) the string is rejoined with |
+| [join] | <code>string</code> | <code>&quot;','&quot;</code> | The character(s) the string is rejoined with |
 
 
 * * *
@@ -140,9 +140,9 @@ An array of `coalesce` objects that will trickle down to the matching index of t
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| [none=] | <code>string</code> |  | The string to use if the value is `null` |
-| [add=] | <code>string</code> |  | A string to append to the value |
-| [insert] | <code>string</code> | <code>&quot;\&quot;%s\&quot;&quot;</code> | A `sprintf` templatethat the value will be placed into |
+| [none] | <code>string</code> |  | The string to use if the value is `null` |
+| [add] | <code>string</code> |  | A string to append to the value |
+| [insert] | <code>string</code> |  | A `sprintf` templatethat the value will be placed into |
 
 
 * * *
