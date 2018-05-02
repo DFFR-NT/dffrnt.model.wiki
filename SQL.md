@@ -1,8 +1,3 @@
-
-* * *
-
-<a name="SQL"></a>
-
 ## SQL
 **Kind**: global class
 
