@@ -143,3 +143,6 @@ Sends out `database` logs.
 | --- | --- | --- |
 | message | <code>string</code> | On `success`; message is displayed _as-is_. On `error` it's used as a `sprintf`_-style_ template for `err.message`. |
 | err | <code>Error</code> | An `error` object; if applicable. |
+
+
+* * *
