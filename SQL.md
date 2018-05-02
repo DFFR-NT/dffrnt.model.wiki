@@ -1,8 +1,7 @@
-## SQL
-A collection of SQL Utilities
+_A collection of SQL Utilities_
 **Kind**: global class
 
-* [SQL](#sql)
+* [SQL](#)
     * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](QRY#QRY)
     * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](QRY#QRY)
     * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY#QRY)
