@@ -1,5 +1,3 @@
-<a name="QueryError"></a>
-
 ## QueryError ⇐ <code>SyntaxError</code>
 Throws an instance of QueryError.
 
