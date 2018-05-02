@@ -1,4 +1,4 @@
-# QRY ⇐ <code>EPROXY</code>
+## QRY ⇐ <code>EPROXY</code>
 Creates `SQL` queries with integrity in mind
 
 **Kind**: global class
