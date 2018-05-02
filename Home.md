@@ -14,6 +14,6 @@
 
 <dl>
 <dt><a href="wiki/SQL">SQL</a></dt>
-<dd><p>A collection of useful <code>SQL</code>-related <code>functions</code>.</p>
+<dd><p>A collection of useful <code>SQL</code><i>-related</i> <code>functions</code>.</p>
 </dd>
 </dl>
