@@ -1,5 +1,9 @@
 ### **[Home](/DFFR-NT/dffrnt.model/wiki)**
 
+## Global
+
+> ### **[Types](/DFFR-NT/dffrnt.model/wiki/Types)**
+
 ## Classes
 
 > ### **[Connection](/DFFR-NT/dffrnt.model/wiki/Connection)**<br>
@@ -9,7 +13,3 @@
 ## Errors
 
 > ### **[QueryError](/DFFR-NT/dffrnt.model/wiki/QueryError)**
-
-## Global
-
-> ### **[Types](/DFFR-NT/dffrnt.model/wiki/Types)**
