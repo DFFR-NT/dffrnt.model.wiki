@@ -1,9 +1,10 @@
-## QueryError ⇐ <code>SyntaxError</code>
-Throws an instance of QueryError.
+_Throws an instance of QueryError._
 
-**Kind**: global class
-**Extends**: <code>SyntaxError</code>
-**Access**: protected
+**Kind**: global class 
+
+**Extends**: <code>SyntaxError</code> 
+
+**Access**: protected 
 
 * * *
 
