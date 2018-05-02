@@ -2,28 +2,32 @@ _A collection of SQL Utilities_
 **Kind**: global class
 
 * **[SQL](#)**
-    * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](QRY#QRY)
-    * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](QRY#QRY)
-    * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY#QRY)
-    * [`.UPD(table, ...options)`](#SQL.UPD) ⇒ [<code>QRY</code>](QRY#QRY)
-    * [`.DEL()`](#SQL.DEL) ⇒ [<code>QRY</code>](#QRY)
-    * [`.PLACEHOLD(key)`](#SQL.PLACEHOLD) ⇒ <code>RegExp</code>
-    * [`.FORMAT(query, values)`](#SQL.FORMAT) ⇒ <code>string</code>
-    * [`.CLAUSE(column, operator, condition, prefix)`](#SQL.CLAUSE) ⇒ <code>string</code>
-    * [`.TYPE(field, next)`](#SQL.TYPE) ⇒ <code>mysql.parser</code>
-    * [`.PAGE(vals, threshold)`](#SQL.PAGE) ⇒ <code>Object</code>
-    * [`.JOIN(vals, [filter], [coalesce], [convert])`](#SQL.JOIN) ⇒ <code>string</code>
-    * [`.LIST(vals, [filters], [coalesces], [converters])`](#SQL.LIST) ⇒ <code>Array.&lt;string&gt;</code>
-    * [`.BRKT(val, brackets, join)`](#SQL.BRKT) ⇒ <code>string</code>
-    * [`.COALESCE()`](#SQL.COALESCE) ⇒ <code>string</code>
-    * [`.CONCAT(...args)`](#SQL.CONCAT) ⇒ <code>string</code>
-    * [`.CONCAT_WS(separator, ...args)`](#SQL.CONCAT_WS) ⇒ <code>string</code>
-    * [`.SOCKET([options])`](#SQL.SOCKET) ⇒ <code>string</code>
-    * [`.LIMIT(lmt)`](#SQL.LIMIT) ⇒ <code>string</code>
-    * [`.OFFSET(ofs)`](#SQL.OFFSET) ⇒ <code>string</code>
+    * **[QRY Methods](#qry-methods)**
+        * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](QRY#QRY)
+        * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](QRY#QRY)
+        * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY#QRY)
+        * [`.UPD(table, ...options)`](#SQL.UPD) ⇒ [<code>QRY</code>](QRY#QRY)
+        * [`.DEL()`](#SQL.DEL) ⇒ [<code>QRY</code>](#QRY)
+    * **[Static](#static)**
+        * [`.PLACEHOLD(key)`](#SQL.PLACEHOLD) ⇒ <code>RegExp</code>
+        * [`.FORMAT(query, values)`](#SQL.FORMAT) ⇒ <code>string</code>
+        * [`.CLAUSE(column, operator, condition, prefix)`](#SQL.CLAUSE) ⇒ <code>string</code>
+        * [`.TYPE(field, next)`](#SQL.TYPE) ⇒ <code>mysql.parser</code>
+        * [`.PAGE(vals, threshold)`](#SQL.PAGE) ⇒ <code>Object</code>
+        * [`.JOIN(vals, [filter], [coalesce], [convert])`](#SQL.JOIN) ⇒ <code>string</code>
+        * [`.LIST(vals, [filters], [coalesces], [converters])`](#SQL.LIST) ⇒ <code>Array.&lt;string&gt;</code>
+        * [`.BRKT(val, brackets, join)`](#SQL.BRKT) ⇒ <code>string</code>
+        * [`.COALESCE()`](#SQL.COALESCE) ⇒ <code>string</code>
+        * [`.CONCAT(...args)`](#SQL.CONCAT) ⇒ <code>string</code>
+        * [`.CONCAT_WS(separator, ...args)`](#SQL.CONCAT_WS) ⇒ <code>string</code>
+        * [`.SOCKET([options])`](#SQL.SOCKET) ⇒ <code>string</code>
+        * [`.LIMIT(lmt)`](#SQL.LIMIT) ⇒ <code>string</code>
+        * [`.OFFSET(ofs)`](#SQL.OFFSET) ⇒ <code>string</code>
 
 
 * * *
+
+## QRY Methods
 
 <a name="SQL.QRY"></a>
 
@@ -96,6 +100,8 @@ Begin a `DELETE` statement
 **Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 * * *
+
+## Static
 
 <a name="SQL.PLACEHOLD"></a>
 
