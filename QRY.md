@@ -540,3 +540,6 @@ Yields an `Array` of formatted exmaples
 
 **Kind**: static method of [<code>QRY</code>](#QRY)
 **Returns**: <code>Array.&lt;string&gt;</code> - An `Array` of formatted exmaples
+
+
+* * *
