@@ -5,7 +5,7 @@
 >    >    * Describes the `global` database `server` settings.
 > 1. [TypeDefs](#typedefs)
 >    > 1. _[DBConfig](#dbconfig) : **`object`**_
->    >    * Describes the `global` database `settings`.`Config` object (_used for all `pool` servers)).
+>    >    * Describes the `global` database `settings`.`Config` object (_used for all `pool` servers_).
 >    > 1. _[DBServer](#dbserver) : **`object`**_
 >    >    * Describes the connection info for a DB Pool `server` specified in `settings`.`Pool`.
 >    > 1. _[QModifier](#qmodifier) : **`object`**_
