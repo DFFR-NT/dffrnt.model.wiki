@@ -1,4 +1,5 @@
 _A collection of SQL Utilities_
+
 **Kind**: global class
 
 * **[SQL](#)**
