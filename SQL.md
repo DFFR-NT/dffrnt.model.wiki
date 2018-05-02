@@ -8,7 +8,7 @@ _A collection of SQL Utilities_
         * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](QRY)
         * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY)
         * [`.UPD(table, ...options)`](#SQL.UPD) ⇒ [<code>QRY</code>](QRY)
-        * [`.DEL()`](#SQL.DEL) ⇒ [<code>QRY</code>](#QRY)
+        * [`.DEL()`](#SQL.DEL) ⇒ [<code>QRY</code>](QRY)
     * **[Static](#static)**
         * [`.PLACEHOLD(key)`](#SQL.PLACEHOLD) ⇒ <code>RegExp</code>
         * [`.FORMAT(query, values)`](#SQL.FORMAT) ⇒ <code>string</code>
