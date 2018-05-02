@@ -2,7 +2,7 @@ _Creates a new `MySQL` Connection Pool._
 
 **Kind**: global class
 
-* [Connection](#)
+* **[Connection](#)**
     * [`new Connection([settings])`](#new_Connection_new)
     * **[Members](#members)**
         * [`.config`](#Connection+config) : [<code>DBConfig</code>](Types#DBConfig)
