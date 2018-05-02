@@ -1,17 +1,21 @@
-## Classes
+## Contents
 
-<dl>
-<dt><a href="#QRY">QRY</a> ⇐ <code>module:dffrnt.utils/EPROXY</code></dt>
-<dd><p>Creates <code>SQL</code> queries with integrity in mind</p>
-</dd>
-<dt><a href="#QueryError">QueryError</a> ⇐ <code>SyntaxError</code></dt>
-<dd><p>Throws an instance of QueryError.</p>
-</dd>
-<dt><a href="#SQL">SQL</a></dt>
-<dd></dd>
-</dl>
-
-## Typedefs
+> 1. [Classes](#classes)
+>    > 1. _[QRY](#qry) –– Creates `SQL` queries with integrity in mind._
+>    >    * [Members](#members)
+>    >    * [Methods](#methods)
+> 1. [Mixins](#mixins)
+>    > 1. _[DBSettings](#dbsettings) : **`object`**_
+>    >    * Describes the `global` database `server` settings.
+> 1. [TypeDefs](#typedefs)
+>    > 1. _[DBConfig](#dbconfig) : **`object`**_
+>    >    * Describes the `global` database `settings`.`Config` object (used for all `pool` servers).
+>    > 1. _[DBServer](#dbserver) : **`object`**_
+>    >    * Describes the connection info for a DB Pool `server` specified in `settings`.`Pool`.
+>    > 1. _[CBsuccess](#cbsuccess) : **`callback `**_
+>    >    * A `callback` to handle the **MySQL** connection `pool` that was successfully acquired.
+>    > 1. _[CBfailure](#cbfailure) : **`callback`**_
+>    >    * A `callback` to handle the failure to aquire a **MySQL** connection `pool`.
 
 <dl>
 <dt><a href="#QModifier">`QModifier`</a> : <code>object</code></dt>
@@ -27,6 +31,10 @@
 <dd><p>A <code>callback</code> to handle an custom transformations for each filter.</p>
 </dd>
 </dl>
+
+* * *
+
+# Classes
 
 <a name="QRY"></a>
 
@@ -550,25 +558,5 @@ Yields an `Array` of formatted exmaples
 
 * * *
 
-<a name="QueryError"></a>
-
-## QueryError ⇐ <code>SyntaxError</code>
-Throws an instance of QueryError.
-
-**Kind**: global class
-**Extends**: <code>SyntaxError</code>
-**Access**: protected
-
-* * *
-
-<a name="new_QueryError_new"></a>
-
-### `new QueryError(keyword, target)`
-Creates an instance of QueryError.
-
-
-| Param | Type | Description |
-| --- | --- | --- |
-| keyword | <code>string</code> | The `keyword` that caused the `Error` |
-| target | <code>DCT</code> | The `DCT` object throwing the `Error` |
+## Typedefs
 
