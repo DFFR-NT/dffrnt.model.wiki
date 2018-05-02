@@ -7,11 +7,7 @@
 
 * * *
 
-# Classes
-
-<a name="Connection"></a>
-
-## Connection
+# Connection
 Creates a new `MySQL` Connection Pool.
 
 **Kind**: global class
