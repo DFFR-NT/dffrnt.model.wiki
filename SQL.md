@@ -1,8 +1,8 @@
 ## SQL
+A collection of SQL Utilities
 **Kind**: global class
 
 * [SQL](#sql)
-    * [`new SQL()`](QRY#new_SQL_new)
     * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](QRY#QRY)
     * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](QRY#QRY)
     * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY#QRY)
@@ -22,14 +22,6 @@
     * [`.SOCKET([options])`](#SQL.SOCKET) ⇒ <code>string</code>
     * [`.LIMIT(lmt)`](#SQL.LIMIT) ⇒ <code>string</code>
     * [`.OFFSET(ofs)`](#SQL.OFFSET) ⇒ <code>string</code>
-
-
-* * *
-
-<a name="new_SQL_new"></a>
-
-### `new SQL()`
-A collection of SQL Utilities
 
 
 * * *
@@ -321,3 +313,6 @@ Creates an `OFFSET` clause for use in a `SQL` query
 | Param | Type | Description |
 | --- | --- | --- |
 | ofs | <code>number</code> | The offset value |
+
+
+* * *
