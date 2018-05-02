@@ -4,7 +4,7 @@ _Creates `SQL` queries with integrity in mind_
 
 **Extends**: <code>EPROXY</code>
 
-* [QRY](#) ⇐ <code>EPROXY</code>
+* **[QRY](#) ⇐ <code>EPROXY</code>**
     * [`new QRY([debug])`](#new_QRY_new)
     * **[Statements](#statements)**
         * [`.SLC()`](#QRY+SLC) ⇒ `this`
