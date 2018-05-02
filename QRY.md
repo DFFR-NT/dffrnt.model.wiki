@@ -1,6 +1,7 @@
 _Creates `SQL` queries with integrity in mind_
 
 **Kind**: global class
+
 **Extends**: <code>EPROXY</code>
 
 * [QRY](#) ⇐ <code>EPROXY</code>
