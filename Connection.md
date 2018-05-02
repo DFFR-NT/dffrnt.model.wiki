@@ -1,25 +1,16 @@
-## Contents
-
-> 1. [Classes](#classes)
->    > 1. _[Connection](#connection) –– Creates a new `MySQL` Connection Pool._
->    >    * [Members](#members)
->    >    * [Methods](#methods)
-
-* * *
-
-# Connection
+## Connection
 Creates a new `MySQL` Connection Pool.
 
 **Kind**: global class
 
 * [Connection](#Connection)
     * [`new Connection([settings])`](#new_Connection_new)
-    * Members
+    * **[Members](#members)**
         * [`.config`](#Connection+config) : [<code>DBConfig</code>](#DBConfig)
         * [`.servers`](#Connection+servers) : [<code>DBPool</code>](#DBPool)
         * [`.pool`](#Connection+pool) : <code>MySQL.PoolCluster</code>
         * [`.keptAlive`](#Connection+keptAlive) : <code>boolean</code>
-    * Methods
+    * **[Methods](#methods)**
         * [`.init()`](#Connection+init)
         * [`.ping()`](#Connection+ping)
         * [`.keepAlive()`](#Connection+keepAlive)
