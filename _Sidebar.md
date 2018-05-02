@@ -1,15 +1,15 @@
-**[Home](/DFFR-NT/dffrnt.model/wiki)**
+### **[Home](/DFFR-NT/dffrnt.model/wiki)**
 
-### Classes
+## Classes
 
-> **[Connection](/DFFR-NT/dffrnt.model/wiki/Connection)**<br>
-> **[QRY](/DFFR-NT/dffrnt.model/wiki/QRY)**<br>
-> **[SQL](/DFFR-NT/dffrnt.model/wiki/SQL)**<br>
+> ### **[Connection](/DFFR-NT/dffrnt.model/wiki/Connection)**<br>
+> ### **[QRY](/DFFR-NT/dffrnt.model/wiki/QRY)**<br>
+> ### **[SQL](/DFFR-NT/dffrnt.model/wiki/SQL)**<br>
 
-### Errors
+## Errors
 
-> **[QueryError](/DFFR-NT/dffrnt.model/wiki/QueryError)**
+> ### **[QueryError](/DFFR-NT/dffrnt.model/wiki/QueryError)**
 
-### Global
+## Global
 
-> **[Types](/DFFR-NT/dffrnt.model/wiki/Types)**
+> ### **[Types](/DFFR-NT/dffrnt.model/wiki/Types)**
