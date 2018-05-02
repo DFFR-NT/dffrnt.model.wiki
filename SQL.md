@@ -2,7 +2,7 @@ _A collection of SQL Utilities_
 **Kind**: global class
 
 * **[SQL](#)**
-    * **[QRY Methods](#qry-methods)**
+    * **[Callers](#callers)**
         * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](QRY#QRY)
         * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](QRY#QRY)
         * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY#QRY)
@@ -27,7 +27,7 @@ _A collection of SQL Utilities_
 
 * * *
 
-## QRY Methods
+## Callers
 
 <a name="SQL.QRY"></a>
 
