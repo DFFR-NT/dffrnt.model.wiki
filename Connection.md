@@ -1,9 +1,8 @@
-## Connection
-Creates a new `MySQL` Connection Pool.
+_Creates a new `MySQL` Connection Pool._
 
 **Kind**: global class
 
-* [Connection](#Connection)
+* [Connection](#connection)
     * [`new Connection([settings])`](#new_Connection_new)
     * **[Members](#members)**
         * [`.config`](#Connection+config) : [<code>DBConfig</code>](Types#DBConfig)
