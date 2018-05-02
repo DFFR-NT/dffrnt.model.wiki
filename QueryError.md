@@ -17,3 +17,6 @@ Creates an instance of QueryError.
 | --- | --- | --- |
 | keyword | <code>string</code> | The `keyword` that caused the `Error` |
 | target | <code>DCT</code> | The `DCT` object throwing the `Error` |
+
+
+* * *
