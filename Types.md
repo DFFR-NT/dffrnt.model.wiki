@@ -19,7 +19,7 @@
 >    >    * A `callback` to handle the **MySQL** connection `pool` that was successfully acquired.
 >    > 1. _[CBfailure](#cbfailure) : **`callback`**_
 >    >    * A `callback` to handle the failure to aquire a **MySQL** connection `pool`.
->    > 1. [CBConvert](#cbconvert) : **`callback`**_
+>    > 1. _[CBConvert](#cbconvert) : **`callback`**_
 >    >    * A `callback` to handle an custom transformations for each filter.
 
 
