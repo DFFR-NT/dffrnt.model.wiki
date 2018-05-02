@@ -68,7 +68,7 @@ Creates an instance of QRY.
 
 * * *
 
-## Statements
+# Statements
 
 <a name="QRY+SLC"></a>
 
@@ -122,7 +122,7 @@ Begin a `DELETE` statement
 
 * * *
 
-## Columns
+# Columns
 
 <a name="QRY+VALUES"></a>
 
@@ -154,7 +154,7 @@ Designate columns and values of which to `UPDATE`
 
 * * *
 
-## Tables
+# Tables
 
 <a name="QRY+FROM"></a>
 
@@ -207,7 +207,7 @@ Designate a table `UNION` in the query
 
 * * *
 
-## Clauses
+# Clauses
 
 <a name="QRY+WHR"></a>
 
@@ -277,7 +277,7 @@ An `ON` clause
 
 * * *
 
-## Operators
+# Operators
 
 <a name="QRY+IN"></a>
 
@@ -433,7 +433,7 @@ A `NOT` operator
 
 * * *
 
-## Aggregates
+# Aggregates
 
 <a name="QRY+GRP"></a>
 
@@ -465,7 +465,7 @@ An `ORDER BY` statement
 
 * * *
 
-## Options
+# Options
 
 <a name="QRY+LMT"></a>
 
@@ -497,7 +497,7 @@ An `OFFSET` for a `LIMIT`
 
 * * *
 
-## Methods
+# Methods
 
 <a name="QRY+toArgs"></a>
 
@@ -531,7 +531,7 @@ An `OFFSET` for a `LIMIT`
 
 * * *
 
-## Static
+# Static
 
 <a name="QRY.test"></a>
 
