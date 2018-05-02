@@ -4,18 +4,6 @@
 >    > 1. _[Connection](#connection) –– Creates a new `MySQL` Connection Pool._
 >    >    * [Members](#members)
 >    >    * [Methods](#methods)
-> 1. [Mixins](#mixins)
->    > 1. _[DBSettings](#dbsettings) : **`object`**_
->    >    * Describes the `global` database `server` settings.
-> 1. [TypeDefs](#typedefs)
->    > 1. _[DBConfig](#dbconfig) : **`object`**_
->    >    * Describes the `global` database `settings`.`Config` object (used for all `pool` servers).
->    > 1. _[DBServer](#dbserver) : **`object`**_
->    >    * Describes the connection info for a DB Pool `server` specified in `settings`.`Pool`.
->    > 1. _[CBsuccess](#cbsuccess) : **`callback `**_
->    >    * A `callback` to handle the **MySQL** connection `pool` that was successfully acquired.
->    > 1. _[CBfailure](#cbfailure) : **`callback`**_
->    >    * A `callback` to handle the failure to aquire a **MySQL** connection `pool`.
 
 * * *
 
