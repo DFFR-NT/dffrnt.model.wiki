@@ -1,7 +1,7 @@
 ## SQL
 **Kind**: global class
 
-* [SQL](#SQL)
+* [SQL](#sql)
     * [`new SQL()`](#new_SQL_new)
     * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](#QRY)
     * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](#QRY)
