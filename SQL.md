@@ -2,11 +2,11 @@
 **Kind**: global class
 
 * [SQL](#sql)
-    * [`new SQL()`](#new_SQL_new)
-    * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](#QRY)
-    * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](#QRY)
-    * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](#QRY)
-    * [`.UPD(table, ...options)`](#SQL.UPD) ⇒ [<code>QRY</code>](#QRY)
+    * [`new SQL()`](QRY#new_SQL_new)
+    * [`.QRY([instatiate])`](#SQL.QRY) ⇒ [<code>QRY</code>](QRY#QRY)
+    * [`.SLC([...columns])`](#SQL.SLC) ⇒ [<code>QRY</code>](QRY#QRY)
+    * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY#QRY)
+    * [`.UPD(table, ...options)`](#SQL.UPD) ⇒ [<code>QRY</code>](QRY#QRY)
     * [`.DEL()`](#SQL.DEL) ⇒ [<code>QRY</code>](#QRY)
     * [`.PLACEHOLD(key)`](#SQL.PLACEHOLD) ⇒ <code>RegExp</code>
     * [`.FORMAT(query, values)`](#SQL.FORMAT) ⇒ <code>string</code>
@@ -36,11 +36,11 @@ A collection of SQL Utilities
 
 <a name="SQL.QRY"></a>
 
-### `SQL.QRY([instatiate])` ⇒ [<code>QRY</code>](#QRY)
+### `SQL.QRY([instatiate])` ⇒ [<code>QRY</code>](QRY#QRY)
 Instantiates a new `QRY` object, unless otherwise specified
 
-**Kind**: static method of [<code>SQL</code>](#SQL)
-**Returns**: [<code>QRY</code>](#QRY) - An instatiated `QRY` object, unless otherwise specified
+**Kind**: static method of [<code>SQL</code>](QRY#SQL)
+**Returns**: [<code>QRY</code>](QRY#QRY) - An instatiated `QRY` object, unless otherwise specified
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -51,11 +51,11 @@ Instantiates a new `QRY` object, unless otherwise specified
 
 <a name="SQL.SLC"></a>
 
-### `SQL.SLC([...columns])` ⇒ [<code>QRY</code>](#QRY)
+### `SQL.SLC([...columns])` ⇒ [<code>QRY</code>](QRY#QRY)
 Begin a `SELECT` statement
 
-**Kind**: static method of [<code>SQL</code>](#SQL)
-**Returns**: [<code>QRY</code>](#QRY) - The `QRY` instance chain
+**Kind**: static method of [<code>SQL</code>](QRY#SQL)
+**Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -66,11 +66,11 @@ Begin a `SELECT` statement
 
 <a name="SQL.INS"></a>
 
-### `SQL.INS(table, ...columns)` ⇒ [<code>QRY</code>](#QRY)
+### `SQL.INS(table, ...columns)` ⇒ [<code>QRY</code>](QRY#QRY)
 Begin a `INSERT` statement
 
-**Kind**: static method of [<code>SQL</code>](#SQL)
-**Returns**: [<code>QRY</code>](#QRY) - The `QRY` instance chain
+**Kind**: static method of [<code>SQL</code>](QRY#SQL)
+**Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -82,11 +82,11 @@ Begin a `INSERT` statement
 
 <a name="SQL.UPD"></a>
 
-### `SQL.UPD(table, ...options)` ⇒ [<code>QRY</code>](#QRY)
+### `SQL.UPD(table, ...options)` ⇒ [<code>QRY</code>](QRY#QRY)
 Begin a `UPDATE` statement
 
-**Kind**: static method of [<code>SQL</code>](#SQL)
-**Returns**: [<code>QRY</code>](#QRY) - The `QRY` instance chain
+**Kind**: static method of [<code>SQL</code>](QRY#SQL)
+**Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -98,11 +98,11 @@ Begin a `UPDATE` statement
 
 <a name="SQL.DEL"></a>
 
-### `SQL.DEL()` ⇒ [<code>QRY</code>](#QRY)
+### `SQL.DEL()` ⇒ [<code>QRY</code>](QRY#QRY)
 Begin a `DELETE` statement
 
-**Kind**: static method of [<code>SQL</code>](#SQL)
-**Returns**: [<code>QRY</code>](#QRY) - The `QRY` instance chain
+**Kind**: static method of [<code>SQL</code>](QRY#SQL)
+**Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 * * *
 
@@ -198,9 +198,9 @@ A reducer, which filters, coalesces, converts (transforms), and joins delimited 
 | Param | Type | Description |
 | --- | --- | --- |
 | vals | <code>string</code> | Either a string or array of strings to include in the clause. Each subsequent filter/coalesce/converter will be applied to each string |
-| [filter] | [<code>TFilter</code>](#TFilter) | A `TFilter` that will trickle down to the matching index of the `coalesce`/`converter` |
-| [coalesce] | [<code>TCoalesce</code>](#TCoalesce) | A `TCoalesce` objects that will trickle down to the matching index of the `converter` |
-| [convert] | [<code>CBConvert</code>](#CBConvert) | A `CBConvert` to handle custom transformationsmatching the index of the corresponding `filter` object. |
+| [filter] | [<code>TFilter</code>](Types#TFilter) | A `TFilter` that will trickle down to the matching index of the `coalesce`/`converter` |
+| [coalesce] | [<code>TCoalesce</code>](Types#TCoalesce) | A `TCoalesce` objects that will trickle down to the matching index of the `converter` |
+| [convert] | [<code>CBConvert</code>](Types#CBConvert) | A `CBConvert` to handle custom transformationsmatching the index of the corresponding `filter` object. |
 
 
 * * *
@@ -216,9 +216,9 @@ A reducer, which filters, coalesces, converts (transforms), and joins a list of 
 | Param | Type | Description |
 | --- | --- | --- |
 | vals | <code>string</code> \| <code>Array.&lt;string&gt;</code> | Either a string or array of strings to include in the clause. Each subsequent filter/coalesce/converter will be applied to each string |
-| [filters] | [<code>TFilter</code>](#TFilter) \| [<code>Array.&lt;TFilter&gt;</code>](#TFilter) | An array of `TFilters` that will trickle down to the matching index of the `coalesce`/`converters` |
-| [coalesces] | [<code>TCoalesce</code>](#TCoalesce) \| [<code>Array.&lt;TCoalesce&gt;</code>](#TCoalesce) | An array of `TCoalesces` objects that will trickle down to the matching index of the `converters` |
-| [converters] | [<code>CBConvert</code>](#CBConvert) \| [<code>Array.&lt;CBConvert&gt;</code>](#CBConvert) | An array of `CBConverts` to handle custom transformations matching the index of the corresponding `filter` object. |
+| [filters] | [<code>TFilter</code>](Types#TFilter) \| [<code>Array.&lt;TFilter&gt;</code>](#TFilter) | An array of `TFilters` that will trickle down to the matching index of the `coalesce`/`converters` |
+| [coalesces] | [<code>TCoalesce</code>](Types#TCoalesce) \| [<code>Array.&lt;TCoalesce&gt;</code>](#TCoalesce) | An array of `TCoalesces` objects that will trickle down to the matching index of the `converters` |
+| [converters] | [<code>CBConvert</code>](Types#CBConvert) \| [<code>Array.&lt;CBConvert&gt;</code>](#CBConvert) | An array of `CBConverts` to handle custom transformations matching the index of the corresponding `filter` object. |
 
 
 * * *
@@ -321,4 +321,3 @@ Creates an `OFFSET` clause for use in a `SQL` query
 | Param | Type | Description |
 | --- | --- | --- |
 | ofs | <code>number</code> | The offset value |
-
