@@ -6,8 +6,8 @@ Creates a new `MySQL` Connection Pool.
 * [Connection](#Connection)
     * [`new Connection([settings])`](#new_Connection_new)
     * **[Members](#members)**
-        * [`.config`](#Connection+config) : [<code>DBConfig</code>](#DBConfig)
-        * [`.servers`](#Connection+servers) : [<code>DBPool</code>](#DBPool)
+        * [`.config`](#Connection+config) : [<code>DBConfig</code>](Types#DBConfig)
+        * [`.servers`](#Connection+servers) : [<code>DBPool</code>](Types#DBPool)
         * [`.pool`](#Connection+pool) : <code>MySQL.PoolCluster</code>
         * [`.keptAlive`](#Connection+keptAlive) : <code>boolean</code>
     * **[Methods](#methods)**
@@ -32,7 +32,7 @@ Instantiates a new `Connection` object. It can be configured in the following wa
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| [settings] | [<code>DBSettings</code>](#DBSettings) | <code>{}</code> | The database `server` `pool` settings. |
+| [settings] | [<code>DBSettings</code>](Types#DBSettings) | <code>{}</code> | The database `server` `pool` settings. |
 
 
 * * *
@@ -41,7 +41,7 @@ Instantiates a new `Connection` object. It can be configured in the following wa
 
 <a name="Connection+config"></a>
 
-### `connection.config` : [<code>DBConfig</code>](#DBConfig)
+### `connection.config` : [<code>DBConfig</code>](Types#DBConfig)
 Describes the `global` database `settings`.`Config` object (used for all `pool` servers).
 
 **Kind**: instance property of [<code>Connection</code>](#Connection)
@@ -51,7 +51,7 @@ Describes the `global` database `settings`.`Config` object (used for all `pool` 
 
 <a name="Connection+servers"></a>
 
-### `connection.servers` : [<code>DBPool</code>](#DBPool)
+### `connection.servers` : [<code>DBPool</code>](Types#DBPool)
 Describes the collection of DBPool `servers` in `settings`.`Pool`.
 
 **Kind**: instance property of [<code>Connection</code>](#Connection)
@@ -117,8 +117,8 @@ Aquires a `database` connection from the `pool`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| success | [<code>CBsuccess</code>](#CBsuccess) | A `callback` to handle the **MySQL** connection `pool` that was successfully acquired. |
-| failure | [<code>CBfailure</code>](#CBfailure) | A `callback` to handle the failure to aquire a **MySQL** connection `pool`. |
+| success | [<code>CBsuccess</code>](Types#CBsuccess) | A `callback` to handle the **MySQL** connection `pool` that was successfully acquired. |
+| failure | [<code>CBfailure</code>](Types#CBfailure) | A `callback` to handle the failure to aquire a **MySQL** connection `pool`. |
 
 
 * * *
