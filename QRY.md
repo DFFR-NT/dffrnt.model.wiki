@@ -1,10 +1,9 @@
-## QRY ⇐ <code>EPROXY</code>
-Creates `SQL` queries with integrity in mind
+_Creates `SQL` queries with integrity in mind_
 
 **Kind**: global class
 **Extends**: <code>EPROXY</code>
 
-* [QRY](#QRY) ⇐ <code>EPROXY</code>
+* [QRY](#) ⇐ <code>EPROXY</code>
     * [`new QRY([debug])`](#new_QRY_new)
     * **[Statements](#statements)**
         * [`.SLC()`](#QRY+SLC) ⇒ `this`
