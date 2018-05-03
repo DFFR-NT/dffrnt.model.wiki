@@ -9,7 +9,7 @@ __A collection of SQL Utilities__
         * [`.INS(table, ...columns)`](#SQL.INS) ⇒ [<code>QRY</code>](QRY)
         * [`.UPD(table, ...options)`](#SQL.UPD) ⇒ [<code>QRY</code>](QRY)
         * [`.DEL()`](#SQL.DEL) ⇒ [<code>QRY</code>](QRY)
-    * **[Static](#static)**
+    * **[Statics](#statics)**
         * [`.PLACEHOLD(key)`](#SQL.PLACEHOLD) ⇒ <code>RegExp</code>
         * [`.FORMAT(query, values)`](#SQL.FORMAT) ⇒ <code>string</code>
         * [`.CLAUSE(column, operator, condition, prefix)`](#SQL.CLAUSE) ⇒ <code>string</code>
@@ -107,7 +107,7 @@ _Begin a `DELETE` statement_
 
 * * *
 
-# Static
+# Statics
 
 <a name="SQL.PLACEHOLD"></a>
 
