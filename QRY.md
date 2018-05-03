@@ -5,24 +5,24 @@ __Creates `SQL` queries with integrity in mind__
 **Extends**: <code>EPROXY</code>
 
 * **[QRY](#) ⇐ <code>EPROXY</code>**
-    * [`new QRY([debug])`](#new_QRY_new)
+    * [<code>new QRY(debug<sup>_opt_</sup>)</code>](#new_QRY_new)
     * **[Statements](#statements)**
-        * [`.SLC()`](#QRY+SLC) ⇒ `this`
-        * [`.INS(table, [...columns])`](#QRY+INS) ⇒ `this`
-        * [`.UPD(table, ...options)`](#QRY+UPD) ⇒ `this`
-        * [`.DEL()`](#QRY+DEL) ⇒ `this`
+        * [<code>.SLC()</code>](#QRY+SLC) ⇒ `this`
+        * [<code>.INS(table, ...columns<sup>_opt_</sup>)</code>](#QRY+INS) ⇒ `this`
+        * [<code>.UPD(table, ...options)</code>](#QRY+UPD) ⇒ `this`
+        * [<code>.DEL()</code>](#QRY+DEL) ⇒ `this`
     * **[Columns](#columns)**
-        * [`.VALUES(...values)`](#QRY+VALUES) ⇒ `this`
-        * [`.SET(sets)`](#QRY+SET) ⇒ `this`
+        * [<code>.VALUES(...values)</code>](#QRY+VALUES) ⇒ `this`
+        * [<code>.SET(sets)</code>](#QRY+SET) ⇒ `this`
     * **[Tables](#tables)**
-        * [`.FROM(table, [identifier], [database])`](#QRY+FROM) ⇒ `this`
-        * [`.JOIN(kind, table, [identifier], [on], [database])`](#QRY+JOIN) ⇒ `this`
-        * [`.UNI([ALL])`](#QRY+UNI) ⇒ `this`
+        * [<code>.FROM(table, identifier<sup>_opt_</sup>, database<sup>_opt_</sup>)</code>](#QRY+FROM) ⇒ `this`
+        * [<code>.JOIN(kind, table, identifier<sup>_opt_</sup>, on<sup>_opt_</sup>, database<sup>_opt_</sup>)</code>](#QRY+JOIN) ⇒ `this`
+        * [<code>.UNI(ALL<sup>_opt_</sup>)</code>](#QRY+UNI) ⇒ `this`
     * **[Clauses](#clauses)**
-        * [`.WHR([what], [is], [to])`](#QRY+WHR) ⇒ `this`
-        * [`.AND([what], [is], [to])`](#QRY+AND) ⇒ `this`
-        * [`.OR([what], [is], [to])`](#QRY+OR) ⇒ `this`
-        * [`.ON([what], [is], [to])`](#QRY+ON) ⇒ `this`
+        * [<code>.WHR(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code>](#QRY+WHR) ⇒ `this`
+        * [<code>.AND(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code>](#QRY+AND) ⇒ `this`
+        * [<code>.OR(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code>](#QRY+OR) ⇒ `this`
+        * [<code>.ON(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code>](#QRY+ON) ⇒ `this`
     * **[Operators](#operators)**
         * [`.IN`](#QRY+IN) ⇒ `this`
         * [`.EX`](#QRY+EX) ⇒ `this`
@@ -39,31 +39,31 @@ __Creates `SQL` queries with integrity in mind__
         * [`.IS`](#QRY+IS) ⇒ `this`
         * [`.NOT`](#QRY+NOT) ⇒ `this`
     * **[Aggregates](#aggregates)**
-        * [`.GRP(...columns)`](#QRY+GRP) ⇒ `this`
-        * [`.ORD(...columns)`](#QRY+ORD) ⇒ `this`
+        * [<code>.GRP(...columns)</code>](#QRY+GRP) ⇒ `this`
+        * [<code>.ORD(...columns)</code>](#QRY+ORD) ⇒ `this`
     * **[Options](#options)**
-        * [`.LMT(limit)`](#QRY+LMT) ⇒ `this`
-        * [`.OFS(offset)`](#QRY+OFS) ⇒ `this`
+        * [<code>.LMT(limit)</code>](#QRY+LMT) ⇒ `this`
+        * [<code>.OFS(offset)</code>](#QRY+OFS) ⇒ `this`
     * **[Methods](#methods)**
-        * [`.toArgs()`](#QRY+toArgs) ⇒ `Array.<DCT>`
-        * [`.toString()`](#QRY+toString) ⇒ `string`
-        * [`.toSQL()`](#QRY+toSQL) ⇒ `string`
-        * [`.toPretty()`](#QRY+toPretty) ⇒ `string`
+        * [<code>.toArgs()</code>](#QRY+toArgs) ⇒ `Array.<DCT>`
+        * [<code>.toString()</code>](#QRY+toString) ⇒ `string`
+        * [<code>.toSQL()</code>](#QRY+toSQL) ⇒ `string`
+        * [<code>.toPretty()</code>](#QRY+toPretty) ⇒ `string`
     * **[Statics](#statics)**
-        * [`.test()`](#QRY.test) ⇒ `Array.<string>`
+        * [<code>.test()</code>](#QRY.test) ⇒ `Array.<string>`
 
 
 * * *
 
 <a name="new_QRY_new"></a>
 
-### `new QRY([debug])`
+### `new QRY(debug<sup>_opt_</sup>)`
 Creates an instance of QRY.
 
 
 | Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| [debug] | <code>boolean</code> | <code>false</code> | A flag for Debugging purposes |
+| --- | :---: | --- | --- |
+| **debug** <sup>_opt_</sup> | <code>boolean</code> | <code>false</code> | A flag for Debugging purposes |
 
 
 * * *
@@ -72,7 +72,7 @@ Creates an instance of QRY.
 
 <a name="QRY+SLC"></a>
 
-### `QRY.SLC()` ⇒ <code>this</code>
+### <code>QRY.SLC()</code> ⇒ <code>this</code>
 _Begin a `SELECT` statement_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -83,7 +83,7 @@ _Begin a `SELECT` statement_
 
 <a name="QRY+INS"></a>
 
-### `QRY.INS(table, [...columns])` ⇒ <code>this</code>
+### <code>QRY.INS(table, ...columns<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Begin a `INSERT` statement_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -91,16 +91,16 @@ _Begin a `INSERT` statement_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| table | <code>string</code> | The table recieving `INSERTS` |
-| [...columns] | <code>string</code> | The columns recieving `VALUES` |
+| --- | :---: | --- |
+| **table** | <code>string</code> | The table recieving `INSERTS` |
+| **...columns** <sup>_opt_</sup> | <code>string</code> | The columns recieving `VALUES` |
 
 
 * * *
 
 <a name="QRY+UPD"></a>
 
-### `QRY.UPD(table, ...options)` ⇒ <code>this</code>
+### <code>QRY.UPD(table, ...options)</code> ⇒ <code>this</code>
 _Begin a `UPDATE` statement_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -108,16 +108,16 @@ _Begin a `UPDATE` statement_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| table | <code>string</code> | The table recieving `UPDATES` |
-| ...options | <code>string</code> | An optional `identifer` and `database` for the table |
+| --- | :---: | --- |
+| **table** | <code>string</code> | The table recieving `UPDATES` |
+| **...options** | <code>string</code> | An optional `identifer` and `database` for the table |
 
 
 * * *
 
 <a name="QRY+DEL"></a>
 
-### `QRY.DEL()` ⇒ <code>this</code>
+### <code>QRY.DEL()</code> ⇒ <code>this</code>
 _Begin a `DELETE` statement_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -130,7 +130,7 @@ _Begin a `DELETE` statement_
 
 <a name="QRY+VALUES"></a>
 
-### `QRY.VALUES(...values)` ⇒ <code>this</code>
+### <code>QRY.VALUES(...values)</code> ⇒ <code>this</code>
 _Designate `VALUES` of which to `INSERT`_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -138,15 +138,15 @@ _Designate `VALUES` of which to `INSERT`_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| ...values | <code>Array.&lt;string&gt;</code> | The `VALUES` lists for each `INSERT` |
+| --- | :---: | --- |
+| **...values** | <code>Array&lt;string&gt;</code> | The `VALUES` lists for each `INSERT` |
 
 
 * * *
 
 <a name="QRY+SET"></a>
 
-### `QRY.SET(sets)` ⇒ <code>this</code>
+### <code>QRY.SET(sets)</code> ⇒ <code>this</code>
 _Designate columns and values of which to `UPDATE`_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -154,8 +154,8 @@ _Designate columns and values of which to `UPDATE`_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| sets | <code>Object.&lt;string, \*&gt;</code> | An object of `columns` and the `values` they'll be `SET` to |
+| --- | :---: | --- |
+| **sets** | <code>Object.&lt;string, \*&gt;</code> | An object of `columns` and the `values` they'll be `SET` to |
 
 
 * * *
@@ -164,7 +164,7 @@ _Designate columns and values of which to `UPDATE`_
 
 <a name="QRY+FROM"></a>
 
-### `QRY.FROM(table, [identifier], [database])` ⇒ <code>this</code>
+### <code>QRY.FROM(table, identifier<sup>_opt_</sup>, database<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Designate first table the query pertains to_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -172,17 +172,17 @@ _Designate first table the query pertains to_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| table | <code>string</code> \| [<code>QRY</code>](#) | The name of the `FROM` table, or a `QRY` object |
-| [identifier] | <code>string</code> | The `AS` identifier; if needed |
-| [database] | <code>string</code> | The database of this table; if needed |
+| --- | :---: | --- |
+| **table** | <code>string</code> \| [<code>QRY</code>](#) | The name of the `FROM` table, or a `QRY` object |
+| **identifier** <sup>_opt_</sup> | <code>string</code> | The `AS` identifier; if needed |
+| **database** <sup>_opt_</sup> | <code>string</code> | The database of this table; if needed |
 
 
 * * *
 
 <a name="QRY+JOIN"></a>
 
-### `QRY.JOIN(kind, table, [identifier], [on], [database])` ⇒ <code>this</code>
+### <code>QRY.JOIN(kind, table, identifier<sup>_opt_</sup>, on<sup>_opt_</sup>, database<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Designate any a table to `JOIN` in the query_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -190,19 +190,19 @@ _Designate any a table to `JOIN` in the query_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| kind | <code>string</code> | The type of `JOIN` (INNER|LEFT|RIGHT|FULL) |
-| table | <code>string</code> \| [<code>QRY</code>](#) | The name of the `JOIN` table, or a `QRY` object |
-| [identifier] | <code>string</code> | The `AS` identifier; if needed |
-| [on] | <code>Object</code> | The `JOIN` condition; if needed |
-| [database] | <code>string</code> | The database of this table; if needed |
+| --- | :---: | --- |
+| **kind** | <code>string</code> | The type of `JOIN` (INNER|LEFT|RIGHT|FULL) |
+| **table** | <code>string</code> \| [<code>QRY</code>](#) | The name of the `JOIN` table, or a `QRY` object |
+| **identifier** <sup>_opt_</sup> | <code>string</code> | The `AS` identifier; if needed |
+| **on** <sup>_opt_</sup> | <code>Object</code> | The `JOIN` condition; if needed |
+| **database** <sup>_opt_</sup> | <code>string</code> | The database of this table; if needed |
 
 
 * * *
 
 <a name="QRY+UNI"></a>
 
-### `QRY.UNI([ALL])` ⇒ <code>this</code>
+### <code>QRY.UNI(ALL<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Designate a table `UNION` in the query_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -210,8 +210,8 @@ _Designate a table `UNION` in the query_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| [ALL] | <code>boolean</code> | <code>false</code> | If true; this will be `UNION ALL` (removes duplicate) |
+| --- | :---: | --- | --- |
+| **ALL** <sup>_opt_</sup> | <code>boolean</code> | <code>false</code> | If true; this will be `UNION ALL` (removes duplicate) |
 
 
 * * *
@@ -220,7 +220,7 @@ _Designate a table `UNION` in the query_
 
 <a name="QRY+WHR"></a>
 
-### `QRY.WHR([what], [is], [to])` ⇒ <code>this</code>
+### <code>QRY.WHR(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _The `WHERE` clause_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -228,17 +228,17 @@ _The `WHERE` clause_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| [what] | <code>string</code> \| <code>number</code> | The left side of the clause |
-| [is] | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
-| [to] | <code>string</code> \| <code>number</code> | The right side of the clause |
+| --- | :---: | --- |
+| **what** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The left side of the clause |
+| **is** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
+| **to** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The right side of the clause |
 
 
 * * *
 
 <a name="QRY+AND"></a>
 
-### `QRY.AND([what], [is], [to])` ⇒ <code>this</code>
+### <code>QRY.AND(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _An `AND` clause_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -246,17 +246,17 @@ _An `AND` clause_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| [what] | <code>string</code> \| <code>number</code> | The left side of the clause |
-| [is] | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
-| [to] | <code>string</code> \| <code>number</code> | The right side of the clause |
+| --- | :---: | --- |
+| **what** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The left side of the clause |
+| **is** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
+| **to** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The right side of the clause |
 
 
 * * *
 
 <a name="QRY+OR"></a>
 
-### `QRY.OR([what], [is], [to])` ⇒ <code>this</code>
+### <code>QRY.OR(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _An `OR` clause_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -264,17 +264,17 @@ _An `OR` clause_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| [what] | <code>string</code> \| <code>number</code> | The left side of the clause |
-| [is] | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
-| [to] | <code>string</code> \| <code>number</code> | The right side of the clause |
+| --- | :---: | --- |
+| **what** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The left side of the clause |
+| **is** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
+| **to** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The right side of the clause |
 
 
 * * *
 
 <a name="QRY+ON"></a>
 
-### `QRY.ON([what], [is], [to])` ⇒ <code>this</code>
+### <code>QRY.ON(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _An `ON` clause_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -282,10 +282,10 @@ _An `ON` clause_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| [what] | <code>string</code> \| <code>number</code> | The left side of the clause |
-| [is] | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
-| [to] | <code>string</code> \| <code>number</code> | The right side of the clause |
+| --- | :---: | --- |
+| **what** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The left side of the clause |
+| **is** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The operator to judge the clause by |
+| **to** <sup>_opt_</sup> | <code>string</code> \| <code>number</code> | The right side of the clause |
 
 
 * * *
@@ -295,7 +295,7 @@ _An `ON` clause_
 <a name="QRY+IN"></a>
 
 ### `QRY.IN` ⇒ <code>this</code>
-_An `IN(...items)` operator_
+_An <code>IN(...items)</code> operator_
 
 **Kind**: instance property of [<code>QRY</code>](#)
 
@@ -308,7 +308,7 @@ _An `IN(...items)` operator_
 <a name="QRY+EX"></a>
 
 ### `QRY.EX` ⇒ <code>this</code>
-_An `EXISTS(QRY)` operator_
+_An <code>EXISTS(QRY)</code> operator_
 
 **Kind**: instance property of [<code>QRY</code>](#)
 
@@ -478,7 +478,7 @@ _A `NOT` operator_
 
 <a name="QRY+GRP"></a>
 
-### `QRY.GRP(...columns)` ⇒ <code>this</code>
+### <code>QRY.GRP(...columns)</code> ⇒ <code>this</code>
 _A `GROUP BY` statement_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -486,15 +486,15 @@ _A `GROUP BY` statement_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| ...columns | <code>string</code> | The columns to `GROUP BY` |
+| --- | :---: | --- |
+| **...columns** | <code>string</code> | The columns to `GROUP BY` |
 
 
 * * *
 
 <a name="QRY+ORD"></a>
 
-### `QRY.ORD(...columns)` ⇒ <code>this</code>
+### <code>QRY.ORD(...columns)</code> ⇒ <code>this</code>
 _An `ORDER BY` statement_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -502,8 +502,8 @@ _An `ORDER BY` statement_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| ...columns | <code>string</code> | The columns to `ORDER BY` |
+| --- | :---: | --- |
+| **...columns** | <code>string</code> | The columns to `ORDER BY` |
 
 
 * * *
@@ -512,7 +512,7 @@ _An `ORDER BY` statement_
 
 <a name="QRY+LMT"></a>
 
-### `QRY.LMT(limit)` ⇒ <code>this</code>
+### <code>QRY.LMT(limit)</code> ⇒ <code>this</code>
 _A `LIMIT` for the query_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -520,15 +520,15 @@ _A `LIMIT` for the query_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| limit | <code>number</code> | The amount to `LIMIT` the query by |
+| --- | :---: | --- |
+| **limit** | <code>number</code> | The amount to `LIMIT` the query by |
 
 
 * * *
 
 <a name="QRY+OFS"></a>
 
-### `QRY.OFS(offset)` ⇒ <code>this</code>
+### <code>QRY.OFS(offset)</code> ⇒ <code>this</code>
 _An `OFFSET` for a `LIMIT`_
 
 **Kind**: instance method of [<code>QRY</code>](#)
@@ -536,8 +536,8 @@ _An `OFFSET` for a `LIMIT`_
 **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
-| --- | --- | --- |
-| offset | <code>number</code> | The `OFFSET` to start the `LIMIT` at |
+| --- | :---: | --- |
+| **offset** | <code>number</code> | The `OFFSET` to start the `LIMIT` at |
 
 
 * * *
@@ -546,16 +546,16 @@ _An `OFFSET` for a `LIMIT`_
 
 <a name="QRY+toArgs"></a>
 
-### `QRY.toArgs()` ⇒ <code>Array.&lt;DCT&gt;</code>
+### <code>QRY.toArgs()</code> ⇒ <code>Array&lt;DCT&gt;</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
-**Returns**: <code>Array.&lt;DCT&gt;</code> - The raw arguments used for formatting
+**Returns**: <code>Array&lt;DCT&gt;</code> - The raw arguments used for formatting
 
 * * *
 
 <a name="QRY+toString"></a>
 
-### `QRY.toString()` ⇒ <code>string</code>
+### <code>QRY.toString()</code> ⇒ <code>string</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
 **Returns**: <code>string</code> - A formatted query-string
@@ -564,7 +564,7 @@ _An `OFFSET` for a `LIMIT`_
 
 <a name="QRY+toSQL"></a>
 
-### `QRY.toSQL()` ⇒ <code>string</code>
+### <code>QRY.toSQL()</code> ⇒ <code>string</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
 **Returns**: <code>string</code> - A collapsed query-string
@@ -573,7 +573,7 @@ _An `OFFSET` for a `LIMIT`_
 
 <a name="QRY+toPretty"></a>
 
-### `QRY.toPretty()` ⇒ <code>string</code>
+### <code>QRY.toPretty()</code> ⇒ <code>string</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
 **Returns**: <code>string</code> - A formatted query-string with color
@@ -584,12 +584,12 @@ _An `OFFSET` for a `LIMIT`_
 
 <a name="QRY.test"></a>
 
-### `QRY.test()` ⇒ <code>Array.&lt;string&gt;</code>
+### <code>QRY.test()</code> ⇒ <code>Array&lt;string&gt;</code>
 _Yields an `Array` of formatted exmaples_
 
 **Kind**: static method of [<code>QRY</code>](#)
 
-**Returns**: <code>Array.&lt;string&gt;</code> - An `Array` of formatted exmaples
+**Returns**: <code>Array&lt;string&gt;</code> - An `Array` of formatted exmaples
 
 
 * * *
