@@ -36,7 +36,7 @@ Instantiates a new `Connection` object. It can be configured in the following wa
 
 * * *
 
-## Members
+# Members
 
 <a name="Connection+config"></a>
 
@@ -78,7 +78,7 @@ Whether or not the `Connection` is being kept alive
 
 * * *
 
-## Methods
+# Methods
 
 <a name="Connection+init"></a>
 
