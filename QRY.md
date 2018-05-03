@@ -49,7 +49,7 @@ _Creates `SQL` queries with integrity in mind_
         * [`.toString()`](#QRY+toString) ⇒ `string`
         * [`.toSQL()`](#QRY+toSQL) ⇒ `string`
         * [`.toPretty()`](#QRY+toPretty) ⇒ `string`
-    * **[Static](#static)**
+    * **[Statics](#statics)**
         * [`.test()`](#QRY.test) ⇒ `Array.<string>`
 
 
@@ -531,7 +531,7 @@ An `OFFSET` for a `LIMIT`
 
 * * *
 
-# Static
+# Statics
 
 <a name="QRY.test"></a>
 
