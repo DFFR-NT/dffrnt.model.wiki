@@ -28,7 +28,7 @@ _A collection of SQL Utilities_
 
 * * *
 
-## Callers
+# Callers
 
 <a name="SQL.QRY"></a>
 
@@ -102,7 +102,7 @@ Begin a `DELETE` statement
 
 * * *
 
-## Static
+# Static
 
 <a name="SQL.PLACEHOLD"></a>
 
