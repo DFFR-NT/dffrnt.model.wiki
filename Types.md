@@ -30,12 +30,13 @@
 <a name="DBSettings"></a>
 
 ## `DBSettings` : <code>object</code>
-Describes the `global` database `server` settings. It can be configured in the following ways:
-* Via a `settings` object passed directly to the `Connection` on instantiation.
-* Via the `database.cfg.js` file in the `/config/` folder.
-* If neither are found, `Connection` assumes the **local** `mysql` database on your `server`.
+_Describes the `global` database `server` settings. It can be configured in the following ways:_
+_* Via a `settings` object passed directly to the `Connection` on instantiation._
+_* Via the `database.cfg.js` file in the `/config/` folder._
+_* If neither are found, `Connection` assumes the **local** `mysql` database on your `server`._
 
 **Kind**: global mixin
+
 **Properties**
 
 | Name | Type | Description |
@@ -51,9 +52,10 @@ Describes the `global` database `server` settings. It can be configured in the f
 <a name="DBConfig"></a>
 
 ## `DBConfig` : <code>object</code>
-Describes the `global` database `settings`.`Config` object (used for all `pool` servers).
+_Describes the `global` database `settings`.`Config` object (used for all `pool` servers)._
 
 **Kind**: global typedef
+
 **Properties**
 
 | Name | Type | Default | Description |
@@ -72,9 +74,10 @@ Describes the `global` database `settings`.`Config` object (used for all `pool` 
 <a name="DBServer"></a>
 
 ## `DBServer` : <code>object</code>
-Describes the connection info for a DB Pool `server` specified in `settings`.`Pool`.
+_Describes the connection info for a DB Pool `server` specified in `settings`.`Pool`._
 
 **Kind**: global typedef
+
 **Properties**
 
 | Name | Type | Default | Description |
@@ -89,7 +92,7 @@ Describes the connection info for a DB Pool `server` specified in `settings`.`Po
 <a name="DBPool"></a>
 
 ## `DBPool` : <code>Object.&lt;string, DBServer&gt;</code>
-Describes the collection of DBPool `servers` in `settings`.`Pool`.
+_Describes the collection of DBPool `servers` in `settings`.`Pool`._
 
 **Kind**: global typedef
 
@@ -98,9 +101,10 @@ Describes the collection of DBPool `servers` in `settings`.`Pool`.
 <a name="QModifier"></a>
 
 ## `QModifier` : <code>object</code>
-Options for `FROM|JOIN` statements
+_Options for `FROM|JOIN` statements_
 
 **Kind**: global typedef
+
 **Properties**
 
 | Name | Type | Default | Description |
@@ -115,9 +119,10 @@ Options for `FROM|JOIN` statements
 <a name="TFilter"></a>
 
 ## `TFilter` : <code>object</code>
-An object used to filter a delimited string based on a `RegExp` pattern.
+_An object used to filter a delimited string based on a `RegExp` pattern._
 
 **Kind**: global typedef
+
 **Properties**
 
 | Name | Type | Default | Description |
@@ -133,9 +138,10 @@ An object used to filter a delimited string based on a `RegExp` pattern.
 <a name="TCoalesce"></a>
 
 ## `TCoalesce` : <code>object</code>
-An array of `coalesce` objects that will trickle down to the matching index of the `converters`
+_An array of `coalesce` objects that will trickle down to the matching index of the `converters`_
 
 **Kind**: global typedef
+
 **Properties**
 
 | Name | Type | Default | Description |
@@ -152,9 +158,10 @@ An array of `coalesce` objects that will trickle down to the matching index of t
 <a name="CBsuccess"></a>
 
 ## `CBsuccess` : <code>function</code>
-A `callback` to handle the **MySQL** connection `pool` that was successfully acquired.
+_A `callback` to handle the **MySQL** connection `pool` that was successfully acquired._
 
 **Kind**: global typedef
+
 **Properties**
 
 | Name | Type | Description |
@@ -167,9 +174,10 @@ A `callback` to handle the **MySQL** connection `pool` that was successfully acq
 <a name="CBfailure"></a>
 
 ## `CBfailure` : <code>function</code>
-A `callback` to handle the failure to aquire a **MySQL** connection `pool`.
+_A `callback` to handle the failure to aquire a **MySQL** connection `pool`._
 
 **Kind**: global typedef
+
 **Properties**
 
 | Name | Type | Description |
@@ -182,7 +190,7 @@ A `callback` to handle the failure to aquire a **MySQL** connection `pool`.
 <a name="CBConvert"></a>
 
 ## `CBConvert` : <code>function</code>
-A `callback` to handle an custom transformations for each filter.
+_A `callback` to handle an custom transformations for each filter._
 
 **Kind**: global typedef
 
