@@ -3,7 +3,7 @@ __Creates a new `MySQL` Connection Pool.__
 **Kind**: global class
 
 * **[Connection](#)**
-    * [`new Connection([settings])`](#new_Connection_new)
+    * [<code>new Connection(settings<sup>_opt_</sup>)</code>](#new_Connection_new)
     * **[Members](#members)**
         * [`.config`](#Connection+config) : [<code>DBConfig</code>](Types#DBConfig)
         * [`.servers`](#Connection+servers) : [<code>DBPool</code>](Types#DBPool)
@@ -22,7 +22,7 @@ __Creates a new `MySQL` Connection Pool.__
 
 <a name="new_Connection_new"></a>
 
-### `new Connection([settings])`
+### <code>new Connection(settings<sup>_opt_</sup>)</code>
 Instantiates a new `Connection` object. It can be configured in the following ways:
 * Via a `settings` object passed directly to the `Connection` on instantiation.
 * Via the `database.cfg.js` file in the `/config/` folder.
@@ -30,8 +30,8 @@ Instantiates a new `Connection` object. It can be configured in the following wa
 
 
 | Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| [settings] | [<code>DBSettings</code>](Types#DBSettings) | <code>{}</code> | The database `server` `pool` settings. |
+| --- | :---: | --- | --- |
+| **settings** <sup>_opt_</sup> | [<code>DBSettings</code>](Types#DBSettings) | <code>{}</code> | The database `server` `pool` settings. |
 
 
 * * *
@@ -119,9 +119,9 @@ _Aquires a `database` connection from the `pool`._
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
 | Param | Type | Description |
-| --- | --- | --- |
-| success | [<code>CBsuccess</code>](Types#CBsuccess) | A `callback` to handle the **MySQL** connection `pool` that was successfully acquired. |
-| failure | [<code>CBfailure</code>](Types#CBfailure) | A `callback` to handle the failure to aquire a **MySQL** connection `pool`. |
+| --- | :---: | --- |
+| **success** | [<code>CBsuccess</code>](Types#CBsuccess) | A `callback` to handle the **MySQL** connection `pool` that was successfully acquired. |
+| **failure** | [<code>CBfailure</code>](Types#CBfailure) | A `callback` to handle the failure to aquire a **MySQL** connection `pool`. |
 
 
 * * *
@@ -143,9 +143,9 @@ _Sends out `database` logs._
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
 | Param | Type | Description |
-| --- | --- | --- |
-| message | <code>string</code> | On `success`; message is displayed _as-is_. On `error` it's used as a `sprintf`_-style_ template for `err.message`. |
-| err | <code>Error</code> | An `error` object; if applicable. |
+| --- | :---: | --- |
+| **message** | <code>string</code> | On `success`; message is displayed _as-is_. On `error` it's used as a `sprintf`_-style_ template for `err.message`. |
+| **err** | <code>Error</code> | An `error` object; if applicable. |
 
 
 * * *
