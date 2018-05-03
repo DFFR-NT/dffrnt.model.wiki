@@ -1,4 +1,4 @@
-_A collection of SQL Utilities_
+__A collection of SQL Utilities__
 
 **Kind**: global class
 
@@ -33,9 +33,10 @@ _A collection of SQL Utilities_
 <a name="SQL.QRY"></a>
 
 ### `SQL.QRY([instatiate])` ⇒ [<code>QRY</code>](QRY#QRY)
-Instantiates a new `QRY` object, unless otherwise specified
+_Instantiates a new `QRY` object, unless otherwise specified_
 
 **Kind**: static method of [<code>SQL</code>](QRY#SQL)
+
 **Returns**: [<code>QRY</code>](QRY#QRY) - An instatiated `QRY` object, unless otherwise specified
 
 | Param | Type | Default | Description |
@@ -48,9 +49,10 @@ Instantiates a new `QRY` object, unless otherwise specified
 <a name="SQL.SLC"></a>
 
 ### `SQL.SLC([...columns])` ⇒ [<code>QRY</code>](QRY#QRY)
-Begin a `SELECT` statement
+_Begin a `SELECT` statement_
 
 **Kind**: static method of [<code>SQL</code>](QRY#SQL)
+
 **Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 | Param | Type | Description |
@@ -63,9 +65,10 @@ Begin a `SELECT` statement
 <a name="SQL.INS"></a>
 
 ### `SQL.INS(table, ...columns)` ⇒ [<code>QRY</code>](QRY#QRY)
-Begin a `INSERT` statement
+_Begin a `INSERT` statement_
 
 **Kind**: static method of [<code>SQL</code>](QRY#SQL)
+
 **Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 | Param | Type | Description |
@@ -79,9 +82,10 @@ Begin a `INSERT` statement
 <a name="SQL.UPD"></a>
 
 ### `SQL.UPD(table, ...options)` ⇒ [<code>QRY</code>](QRY#QRY)
-Begin a `UPDATE` statement
+_Begin a `UPDATE` statement_
 
 **Kind**: static method of [<code>SQL</code>](QRY#SQL)
+
 **Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 | Param | Type | Description |
@@ -95,9 +99,10 @@ Begin a `UPDATE` statement
 <a name="SQL.DEL"></a>
 
 ### `SQL.DEL()` ⇒ [<code>QRY</code>](QRY#QRY)
-Begin a `DELETE` statement
+_Begin a `DELETE` statement_
 
 **Kind**: static method of [<code>SQL</code>](QRY#SQL)
+
 **Returns**: [<code>QRY</code>](QRY#QRY) - The `QRY` instance chain
 
 * * *
@@ -107,9 +112,10 @@ Begin a `DELETE` statement
 <a name="SQL.PLACEHOLD"></a>
 
 ### `SQL.PLACEHOLD(key)` ⇒ <code>RegExp</code>
-Creates a `regex` pattern to match a query-template placeholder
+_Creates a `regex` pattern to match a query-template placeholder_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>RegExp</code> - The `regex` pattern
 
 | Param | Type | Description |
@@ -122,9 +128,10 @@ Creates a `regex` pattern to match a query-template placeholder
 <a name="SQL.FORMAT"></a>
 
 ### `SQL.FORMAT(query, values)` ⇒ <code>string</code>
-Takes a query-template and replaces the `placeholders` with the values specified
+_Takes a query-template and replaces the `placeholders` with the values specified_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The formatted `SQL` query
 
 | Param | Type | Description |
@@ -138,9 +145,10 @@ Takes a query-template and replaces the `placeholders` with the values specified
 <a name="SQL.CLAUSE"></a>
 
 ### `SQL.CLAUSE(column, operator, condition, prefix)` ⇒ <code>string</code>
-Formats a clause for use in a `SQL` query
+_Formats a clause for use in a `SQL` query_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The formatted `SQL` clause
 
 | Param | Type | Description |
@@ -156,9 +164,10 @@ Formats a clause for use in a `SQL` query
 <a name="SQL.TYPE"></a>
 
 ### `SQL.TYPE(field, next)` ⇒ <code>mysql.parser</code>
-A default type-parser for SQL result columns
+_A default type-parser for SQL result columns_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>mysql.parser</code> - The next field's `parser`
 
 | Param | Type | Description |
@@ -172,9 +181,10 @@ A default type-parser for SQL result columns
 <a name="SQL.PAGE"></a>
 
 ### `SQL.PAGE(vals, threshold)` ⇒ <code>Object</code>
-Restricts a pagination object to positive numbers and any specified thresholds
+_Restricts a pagination object to positive numbers and any specified thresholds_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>Object</code> - The restricted pagination object
 
 | Param | Type | Description |
@@ -188,9 +198,10 @@ Restricts a pagination object to positive numbers and any specified thresholds
 <a name="SQL.JOIN"></a>
 
 ### `SQL.JOIN(vals, [filter], [coalesce], [convert])` ⇒ <code>string</code>
-A reducer, which filters, coalesces, converts (transforms), and joins delimited string to build a complex query-clause
+_A reducer, which filters, coalesces, converts (transforms), and joins delimited string to build a complex query-clause_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The transformed query-clause
 
 | Param | Type | Description |
@@ -206,9 +217,10 @@ A reducer, which filters, coalesces, converts (transforms), and joins delimited 
 <a name="SQL.LIST"></a>
 
 ### `SQL.LIST(vals, [filters], [coalesces], [converters])` ⇒ <code>Array.&lt;string&gt;</code>
-A reducer, which filters, coalesces, converts (transforms), and joins a list of delimited string tobuild a complex Array of query-clauses
+_A reducer, which filters, coalesces, converts (transforms), and joins a list of delimited string tobuild a complex Array of query-clauses_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>Array.&lt;string&gt;</code> - The transformed Array of query-clauses
 
 | Param | Type | Description |
@@ -224,9 +236,10 @@ A reducer, which filters, coalesces, converts (transforms), and joins a list of 
 <a name="SQL.BRKT"></a>
 
 ### `SQL.BRKT(val, brackets, join)` ⇒ <code>string</code>
-Concatenates an Array of values, separated by a specified string, and finally, wrapped in specifiedbrackets
+_Concatenates an Array of values, separated by a specified string, and finally, wrapped in specifiedbrackets_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The formatted expression
 
 | Param | Type | Description |
@@ -241,7 +254,7 @@ Concatenates an Array of values, separated by a specified string, and finally, w
 <a name="SQL.COALESCE"></a>
 
 ### `SQL.COALESCE()` ⇒ <code>string</code>
-Not implemented yet.
+_Not implemented yet._
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
 
@@ -250,9 +263,10 @@ Not implemented yet.
 <a name="SQL.CONCAT"></a>
 
 ### `SQL.CONCAT(...args)` ⇒ <code>string</code>
-Creates an `CONCAT` expression for use in a `SQL` query
+_Creates an `CONCAT` expression for use in a `SQL` query_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The formatted expression
 
 | Param | Type | Description |
@@ -265,9 +279,10 @@ Creates an `CONCAT` expression for use in a `SQL` query
 <a name="SQL.CONCAT_WS"></a>
 
 ### `SQL.CONCAT_WS(separator, ...args)` ⇒ <code>string</code>
-Creates an `CONCAT_WS` expression for use in a `SQL` query
+_Creates an `CONCAT_WS` expression for use in a `SQL` query_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The formatted expression
 
 | Param | Type | Description |
@@ -281,9 +296,10 @@ Creates an `CONCAT_WS` expression for use in a `SQL` query
 <a name="SQL.SOCKET"></a>
 
 ### `SQL.SOCKET([options])` ⇒ <code>string</code>
-Allows you to create `SocketLinks` in a `SQL` query
+_Allows you to create `SocketLinks` in a `SQL` query_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - A column `SELECT` statement that formats `SocketLink` string within a `SQL` query
 
 | Param | Type | Default |
@@ -296,9 +312,10 @@ Allows you to create `SocketLinks` in a `SQL` query
 <a name="SQL.LIMIT"></a>
 
 ### `SQL.LIMIT(lmt)` ⇒ <code>string</code>
-Creates an `LIMIT` clause for use in a `SQL` query
+_Creates an `LIMIT` clause for use in a `SQL` query_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The formatted clause
 
 | Param | Type | Description |
@@ -311,9 +328,10 @@ Creates an `LIMIT` clause for use in a `SQL` query
 <a name="SQL.OFFSET"></a>
 
 ### `SQL.OFFSET(ofs)` ⇒ <code>string</code>
-Creates an `OFFSET` clause for use in a `SQL` query
+_Creates an `OFFSET` clause for use in a `SQL` query_
 
 **Kind**: static method of [<code>SQL</code>](#SQL)
+
 **Returns**: <code>string</code> - The formatted clause
 
 | Param | Type | Description |
