@@ -226,9 +226,9 @@ _A reducer, which filters, coalesces, converts (transforms), and joins a list of
 | Param | Type | Description |
 | --- | --- | --- |
 | vals | <code>string</code> \| <code>Array.&lt;string&gt;</code> | Either a string or array of strings to include in the clause. Each subsequent filter/coalesce/converter will be applied to each string |
-| [filters] | [<code>TFilter</code>](Types#TFilter) \| [<code>Array.&lt;TFilter&gt;</code>](#TFilter) | An array of `TFilters` that will trickle down to the matching index of the `coalesce`/`converters` |
-| [coalesces] | [<code>TCoalesce</code>](Types#TCoalesce) \| [<code>Array.&lt;TCoalesce&gt;</code>](#TCoalesce) | An array of `TCoalesces` objects that will trickle down to the matching index of the `converters` |
-| [converters] | [<code>CBConvert</code>](Types#CBConvert) \| [<code>Array.&lt;CBConvert&gt;</code>](#CBConvert) | An array of `CBConverts` to handle custom transformations matching the index of the corresponding `filter` object. |
+| [filters] | [<code>TFilter</code>](Types#TFilter) \| [<code>Array.&lt;TFilter&gt;</code>](Types#TFilter) | An array of `TFilters` that will trickle down to the matching index of the `coalesce`/`converters` |
+| [coalesces] | [<code>TCoalesce</code>](Types#TCoalesce) \| [<code>Array.&lt;TCoalesce&gt;</code>](Types#TCoalesce) | An array of `TCoalesces` objects that will trickle down to the matching index of the `converters` |
+| [converters] | [<code>CBConvert</code>](Types#CBConvert) \| [<code>Array.&lt;CBConvert&gt;</code>](Types#CBConvert) | An array of `CBConverts` to handle custom transformations matching the index of the corresponding `filter` object. |
 
 
 * * *
