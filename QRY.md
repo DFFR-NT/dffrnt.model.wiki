@@ -546,7 +546,7 @@ _An `OFFSET` for a `LIMIT`_
 
 <a name="QRY+toArgs"></a>
 
-_### `QRY.toArgs()` ⇒ <code>Array.&lt;DCT&gt;</code_>
+### `QRY.toArgs()` ⇒ <code>Array.&lt;DCT&gt;</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
 **Returns**: <code>Array.&lt;DCT&gt;</code> - The raw arguments used for formatting
@@ -555,7 +555,7 @@ _### `QRY.toArgs()` ⇒ <code>Array.&lt;DCT&gt;</code_>
 
 <a name="QRY+toString"></a>
 
-_### `QRY.toString()` ⇒ <code>string</code_>
+### `QRY.toString()` ⇒ <code>string</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
 **Returns**: <code>string</code> - A formatted query-string
@@ -564,7 +564,7 @@ _### `QRY.toString()` ⇒ <code>string</code_>
 
 <a name="QRY+toSQL"></a>
 
-_### `QRY.toSQL()` ⇒ <code>string</code_>
+### `QRY.toSQL()` ⇒ <code>string</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
 **Returns**: <code>string</code> - A collapsed query-string
@@ -573,7 +573,7 @@ _### `QRY.toSQL()` ⇒ <code>string</code_>
 
 <a name="QRY+toPretty"></a>
 
-_### `QRY.toPretty()` ⇒ <code>string</code_>
+### `QRY.toPretty()` ⇒ <code>string</code>
 **Kind**: instance method of [<code>QRY</code>](#)
 
 **Returns**: <code>string</code> - A formatted query-string with color
