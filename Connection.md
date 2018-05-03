@@ -1,4 +1,4 @@
-_Creates a new `MySQL` Connection Pool._
+__Creates a new `MySQL` Connection Pool.__
 
 **Kind**: global class
 
@@ -41,9 +41,10 @@ Instantiates a new `Connection` object. It can be configured in the following wa
 <a name="Connection+config"></a>
 
 ### `connection.config` : [<code>DBConfig</code>](Types#DBConfig)
-Describes the `global` database `settings`.`Config` object (used for all `pool` servers).
+_Describes the `global` database `settings`.`Config` object (used for all `pool` servers)._
 
 **Kind**: instance property of [<code>Connection</code>](#Connection)
+
 **Read only**: true
 
 * * *
@@ -51,9 +52,10 @@ Describes the `global` database `settings`.`Config` object (used for all `pool` 
 <a name="Connection+servers"></a>
 
 ### `connection.servers` : [<code>DBPool</code>](Types#DBPool)
-Describes the collection of DBPool `servers` in `settings`.`Pool`.
+_Describes the collection of DBPool `servers` in `settings`.`Pool`._
 
 **Kind**: instance property of [<code>Connection</code>](#Connection)
+
 **Read only**: true
 
 * * *
@@ -61,9 +63,10 @@ Describes the collection of DBPool `servers` in `settings`.`Pool`.
 <a name="Connection+pool"></a>
 
 ### `connection.pool` : <code>MySQL.PoolCluster</code>
-A MySQL connection `pool`
+_A MySQL connection `pool`_
 
 **Kind**: instance property of [<code>Connection</code>](#Connection)
+
 **Read only**: true
 
 * * *
@@ -71,9 +74,10 @@ A MySQL connection `pool`
 <a name="Connection+keptAlive"></a>
 
 ### `connection.keptAlive` : <code>boolean</code>
-Whether or not the `Connection` is being kept alive
+_Whether or not the `Connection` is being kept alive_
 
 **Kind**: instance property of [<code>Connection</code>](#Connection)
+
 **Read only**: true
 
 * * *
@@ -83,7 +87,7 @@ Whether or not the `Connection` is being kept alive
 <a name="Connection+init"></a>
 
 ### `connection.init()`
-Initiates the Database `pool`.
+_Initiates the Database `pool`._
 
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
@@ -92,7 +96,7 @@ Initiates the Database `pool`.
 <a name="Connection+ping"></a>
 
 ### `connection.ping()`
-Sends a `ping` to the `database`, expecting a response.
+_Sends a `ping` to the `database`, expecting a response._
 
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
@@ -101,7 +105,7 @@ Sends a `ping` to the `database`, expecting a response.
 <a name="Connection+keepAlive"></a>
 
 ### `connection.keepAlive()`
-Will continually `ping` the `db` at an interval specified in the `configs`.
+_Will continually `ping` the `db` at an interval specified in the `configs`._
 
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
@@ -110,7 +114,7 @@ Will continually `ping` the `db` at an interval specified in the `configs`.
 <a name="Connection+acquire"></a>
 
 ### `connection.acquire(success, failure)`
-Aquires a `database` connection from the `pool`.
+_Aquires a `database` connection from the `pool`._
 
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
@@ -125,7 +129,7 @@ Aquires a `database` connection from the `pool`.
 <a name="Connection+finish"></a>
 
 ### `connection.finish()`
-Closes the `database` connection.
+_Closes the `database` connection._
 
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
@@ -134,7 +138,7 @@ Closes the `database` connection.
 <a name="Connection+log"></a>
 
 ### `connection.log(message, err)`
-Sends out `database` logs.
+_Sends out `database` logs._
 
 **Kind**: instance method of [<code>Connection</code>](#Connection)
 
