@@ -278,28 +278,28 @@ _Allows you to create `SocketLinks` in a `SQL` query_
 
 <a name="SQL.LIMIT"></a>
 
-### <code>SQL.LIMIT(lmt)</code> ⇒ <code>string</code>
+### <code>SQL.LIMIT(limit)</code> ⇒ <code>string</code>
 _Creates an `LIMIT` clause for use in a `SQL` query_
 * **Kind**: static method of [<code>SQL</code>](#SQL)
 * **Returns**: <code>string</code> - The formatted clause
 
 | Param | Type | Description |
 | --- | :---: | --- |
-| **lmt** | <code>number</code> | The limit value |
+| **limit** | <code>number</code> | The limit value |
 
 
 * * *
 
 <a name="SQL.OFFSET"></a>
 
-### <code>SQL.OFFSET(ofs)</code> ⇒ <code>string</code>
+### <code>SQL.OFFSET(offset)</code> ⇒ <code>string</code>
 _Creates an `OFFSET` clause for use in a `SQL` query_
 * **Kind**: static method of [<code>SQL</code>](#SQL)
 * **Returns**: <code>string</code> - The formatted clause
 
 | Param | Type | Description |
 | --- | :---: | --- |
-| **ofs** | <code>number</code> | The offset value |
+| ** offset** | <code>number</code> | The offset value |
 
 
 * * *
