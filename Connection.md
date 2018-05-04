@@ -1,5 +1,6 @@
 __Creates a new `MySQL` Connection Pool.__
-* **Kind**: global class
+
+**Kind**: global class
 
 * **[Connection](#)**
     * [<code>new Connection(settings<sup>_opt_</sup>)</code>](#new_Connection_new)
