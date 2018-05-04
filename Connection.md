@@ -23,16 +23,14 @@ __Creates a new `MySQL` Connection Pool.__
 <a name="new_Connection_new"></a>
 
 ### <code>new Connection(settings<sup>_opt_</sup>)</code>
-Instantiates a new `Connection` object. It can be configured in the following ways:
-* Via a `settings` object passed directly to the `Connection` on instantiation.
-* Via the `database.cfg.js` file in the `/config/` folder.
-* If neither are found, `Connection` assumes the **local** `mysql` database on your `server`.
-
+_Instantiates a new `Connection` object. It can be configured in the following ways:_
+* _Via a `settings` object passed directly to the `Connection` on instantiation._
+* _Via the `database.cfg.js` file in the `/config/` folder._
+* _If neither are found, `Connection` assumes the **local** `mysql` database on your `server`._
 
 | Param | Type | Default | Description |
 | --- | :---: | --- | --- |
 | **settings** <sup>_opt_</sup> | [<code>DBSettings</code>](Types#DBSettings) | <code>{}</code> | The database `server` `pool` settings. |
-
 
 * * *
 
