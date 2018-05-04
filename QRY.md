@@ -469,28 +469,32 @@ _An `OFFSET` for a `LIMIT`_
 
 <a name="QRY+toArgs"></a>
 
-### <code>QRY.toArgs()</code> ⇒ <code>Array&lt;DCT&gt;</code>* **Kind**: instance method of [<code>QRY</code>](#)
+### <code>QRY.toArgs()</code> ⇒ <code>Array&lt;DCT&gt;</code>
+* **Kind**: instance method of [<code>QRY</code>](#)
 * **Returns**: <code>Array&lt;DCT&gt;</code> - The raw arguments used for formatting
 
 * * *
 
 <a name="QRY+toString"></a>
 
-### <code>QRY.toString()</code> ⇒ <code>string</code>* **Kind**: instance method of [<code>QRY</code>](#)
+### <code>QRY.toString()</code> ⇒ <code>string</code>
+* **Kind**: instance method of [<code>QRY</code>](#)
 * **Returns**: <code>string</code> - A formatted query-string
 
 * * *
 
 <a name="QRY+toSQL"></a>
 
-### <code>QRY.toSQL()</code> ⇒ <code>string</code>* **Kind**: instance method of [<code>QRY</code>](#)
+### <code>QRY.toSQL()</code> ⇒ <code>string</code>
+* **Kind**: instance method of [<code>QRY</code>](#)
 * **Returns**: <code>string</code> - A collapsed query-string
 
 * * *
 
 <a name="QRY+toPretty"></a>
 
-### <code>QRY.toPretty()</code> ⇒ <code>string</code>* **Kind**: instance method of [<code>QRY</code>](#)
+### <code>QRY.toPretty()</code> ⇒ <code>string</code>
+* **Kind**: instance method of [<code>QRY</code>](#)
 * **Returns**: <code>string</code> - A formatted query-string with color
 
 * * *
