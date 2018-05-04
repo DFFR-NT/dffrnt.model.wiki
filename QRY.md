@@ -1,5 +1,5 @@
 __Creates `SQL` queries with integrity in mind__
-* **Kind**: global class
+**Kind**: global class
 
 **Extends**: <code>EPROXY</code>
 
