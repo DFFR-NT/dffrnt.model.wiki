@@ -1,4 +1,5 @@
 ### **[Home](/DFFR-NT/dffrnt.model/wiki)**
+* * *
 ### Classes
 >    > #### **[Connection](/DFFR-NT/dffrnt.model/wiki/Connection)**
 >    > #### **[QRY](/DFFR-NT/dffrnt.model/wiki/QRY)**
