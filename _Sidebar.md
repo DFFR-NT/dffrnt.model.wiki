@@ -8,3 +8,4 @@
 ### Global
 >    > #### **[QueryError](/DFFR-NT/dffrnt.model/wiki/QueryError)**
 >    > #### **[Types](/DFFR-NT/dffrnt.model/wiki/Types)**
+* * *
