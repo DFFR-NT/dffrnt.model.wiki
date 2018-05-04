@@ -1,4 +1,4 @@
-__Creates `SQL` queries with integrity in mind__
+_Creates `SQL` queries with integrity in mind_
 **Kind**: global class
 
 **Extends**: <code>EPROXY</code>
