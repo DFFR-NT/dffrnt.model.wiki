@@ -1,6 +1,5 @@
 __Creates `SQL` queries with integrity in mind__
-
-**Kind**: global class
+* **Kind**: global class
 
 **Extends**: <code>EPROXY</code>
 
@@ -74,10 +73,8 @@ Creates an instance of QRY.
 
 ### <code>QRY.SLC()</code> ⇒ <code>this</code>
 _Begin a `SELECT` statement_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 * * *
 
@@ -85,10 +82,8 @@ _Begin a `SELECT` statement_
 
 ### <code>QRY.INS(table, ...columns<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Begin a `INSERT` statement_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -102,10 +97,8 @@ _Begin a `INSERT` statement_
 
 ### <code>QRY.UPD(table, ...options)</code> ⇒ <code>this</code>
 _Begin a `UPDATE` statement_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -119,10 +112,8 @@ _Begin a `UPDATE` statement_
 
 ### <code>QRY.DEL()</code> ⇒ <code>this</code>
 _Begin a `DELETE` statement_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 * * *
 
@@ -132,10 +123,8 @@ _Begin a `DELETE` statement_
 
 ### <code>QRY.VALUES(...values)</code> ⇒ <code>this</code>
 _Designate `VALUES` of which to `INSERT`_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -148,10 +137,8 @@ _Designate `VALUES` of which to `INSERT`_
 
 ### <code>QRY.SET(sets)</code> ⇒ <code>this</code>
 _Designate columns and values of which to `UPDATE`_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -166,10 +153,8 @@ _Designate columns and values of which to `UPDATE`_
 
 ### <code>QRY.FROM(table, identifier<sup>_opt_</sup>, database<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Designate first table the query pertains to_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -184,10 +169,8 @@ _Designate first table the query pertains to_
 
 ### <code>QRY.JOIN(kind, table, identifier<sup>_opt_</sup>, on<sup>_opt_</sup>, database<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Designate any a table to `JOIN` in the query_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -204,10 +187,8 @@ _Designate any a table to `JOIN` in the query_
 
 ### <code>QRY.UNI(ALL<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _Designate a table `UNION` in the query_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Default | Description |
 | --- | :---: | --- | --- |
@@ -222,10 +203,8 @@ _Designate a table `UNION` in the query_
 
 ### <code>QRY.WHR(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _The `WHERE` clause_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -240,10 +219,8 @@ _The `WHERE` clause_
 
 ### <code>QRY.AND(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _An `AND` clause_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -258,10 +235,8 @@ _An `AND` clause_
 
 ### <code>QRY.OR(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _An `OR` clause_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -276,10 +251,8 @@ _An `OR` clause_
 
 ### <code>QRY.ON(what<sup>_opt_</sup>, is<sup>_opt_</sup>, to<sup>_opt_</sup>)</code> ⇒ <code>this</code>
 _An `ON` clause_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -296,12 +269,9 @@ _An `ON` clause_
 
 ### `QRY.IN` ⇒ <code>this</code>
 _An <code>IN(...items)</code> operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -309,12 +279,9 @@ _An <code>IN(...items)</code> operator_
 
 ### `QRY.EX` ⇒ <code>this</code>
 _An <code>EXISTS(QRY)</code> operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -322,12 +289,9 @@ _An <code>EXISTS(QRY)</code> operator_
 
 ### `QRY.EQ` ⇒ <code>this</code>
 _A `=` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -335,12 +299,9 @@ _A `=` operator_
 
 ### `QRY.NE` ⇒ <code>this</code>
 _A `<>` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -348,12 +309,9 @@ _A `<>` operator_
 
 ### `QRY.GT` ⇒ <code>this</code>
 _A `>` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -361,12 +319,9 @@ _A `>` operator_
 
 ### `QRY.LT` ⇒ <code>this</code>
 _A `<` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -374,12 +329,9 @@ _A `<` operator_
 
 ### `QRY.GE` ⇒ <code>this</code>
 _A `>=` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -387,12 +339,9 @@ _A `>=` operator_
 
 ### `QRY.LE` ⇒ <code>this</code>
 _A `<=` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -400,12 +349,9 @@ _A `<=` operator_
 
 ### `QRY.LK` ⇒ <code>this</code>
 _A `LIKE` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -413,12 +359,9 @@ _A `LIKE` operator_
 
 ### `QRY.RX` ⇒ <code>this</code>
 _A `REGEXP` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -426,12 +369,9 @@ _A `REGEXP` operator_
 
 ### `QRY.RL` ⇒ <code>this</code>
 _A `RLIKE` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -439,12 +379,9 @@ _A `RLIKE` operator_
 
 ### `QRY.BT` ⇒ <code>this</code>
 _A `BETWEEN` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -452,12 +389,9 @@ _A `BETWEEN` operator_
 
 ### `QRY.IS` ⇒ <code>this</code>
 _A `IS` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -465,12 +399,9 @@ _A `IS` operator_
 
 ### `QRY.NOT` ⇒ <code>this</code>
 _A `NOT` operator_
-
-**Kind**: instance property of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
-
-**Read only**: true
+* **Kind**: instance property of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
+* **Read only**: true
 
 * * *
 
@@ -480,10 +411,8 @@ _A `NOT` operator_
 
 ### <code>QRY.GRP(...columns)</code> ⇒ <code>this</code>
 _A `GROUP BY` statement_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -496,10 +425,8 @@ _A `GROUP BY` statement_
 
 ### <code>QRY.ORD(...columns)</code> ⇒ <code>this</code>
 _An `ORDER BY` statement_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -514,10 +441,8 @@ _An `ORDER BY` statement_
 
 ### <code>QRY.LMT(limit)</code> ⇒ <code>this</code>
 _A `LIMIT` for the query_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -530,10 +455,8 @@ _A `LIMIT` for the query_
 
 ### <code>QRY.OFS(offset)</code> ⇒ <code>this</code>
 _An `OFFSET` for a `LIMIT`_
-
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>this</code> - The `QRY` instance chain
+* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>this</code> - The `QRY` instance chain
 
 | Param | Type | Description |
 | --- | :---: | --- |
@@ -546,37 +469,29 @@ _An `OFFSET` for a `LIMIT`_
 
 <a name="QRY+toArgs"></a>
 
-### <code>QRY.toArgs()</code> ⇒ <code>Array&lt;DCT&gt;</code>
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>Array&lt;DCT&gt;</code> - The raw arguments used for formatting
+### <code>QRY.toArgs()</code> ⇒ <code>Array&lt;DCT&gt;</code>* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>Array&lt;DCT&gt;</code> - The raw arguments used for formatting
 
 * * *
 
 <a name="QRY+toString"></a>
 
-### <code>QRY.toString()</code> ⇒ <code>string</code>
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>string</code> - A formatted query-string
+### <code>QRY.toString()</code> ⇒ <code>string</code>* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>string</code> - A formatted query-string
 
 * * *
 
 <a name="QRY+toSQL"></a>
 
-### <code>QRY.toSQL()</code> ⇒ <code>string</code>
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>string</code> - A collapsed query-string
+### <code>QRY.toSQL()</code> ⇒ <code>string</code>* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>string</code> - A collapsed query-string
 
 * * *
 
 <a name="QRY+toPretty"></a>
 
-### <code>QRY.toPretty()</code> ⇒ <code>string</code>
-**Kind**: instance method of [<code>QRY</code>](#)
-
-**Returns**: <code>string</code> - A formatted query-string with color
+### <code>QRY.toPretty()</code> ⇒ <code>string</code>* **Kind**: instance method of [<code>QRY</code>](#)
+* **Returns**: <code>string</code> - A formatted query-string with color
 
 * * *
 
@@ -586,10 +501,8 @@ _An `OFFSET` for a `LIMIT`_
 
 ### <code>QRY.test()</code> ⇒ <code>Array&lt;string&gt;</code>
 _Yields an `Array` of formatted exmaples_
-
-**Kind**: static method of [<code>QRY</code>](#)
-
-**Returns**: <code>Array&lt;string&gt;</code> - An `Array` of formatted exmaples
+* **Kind**: static method of [<code>QRY</code>](#)
+* **Returns**: <code>Array&lt;string&gt;</code> - An `Array` of formatted exmaples
 
 
 * * *
