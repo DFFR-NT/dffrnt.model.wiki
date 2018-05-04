@@ -1,5 +1,6 @@
 __A collection of SQL Utilities__
-* **Kind**: global class
+
+**Kind**: global class
 
 * **[SQL](#)**
     * **[Callers](#callers)**
