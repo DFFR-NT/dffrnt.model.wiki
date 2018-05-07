@@ -44,12 +44,12 @@ _Creates `SQL` queries with integrity in mind_
         * [<code>.LMT(limit)</code>](#QRY+LMT) ⇒ `this`
         * [<code>.OFS(offset)</code>](#QRY+OFS) ⇒ `this`
     * **[Methods](#methods)**
-        * [<code>.toArgs()</code>](#QRY+toArgs) ⇒ `Array.<DCT>`
+        * [<code>.toArgs()</code>](#QRY+toArgs) ⇒ `Array<DCT>`
         * [<code>.toString()</code>](#QRY+toString) ⇒ `string`
         * [<code>.toSQL()</code>](#QRY+toSQL) ⇒ `string`
         * [<code>.toPretty()</code>](#QRY+toPretty) ⇒ `string`
     * **[Statics](#statics)**
-        * [<code>.test()</code>](#QRY.test) ⇒ `Array.<string>`
+        * [<code>.test()</code>](#QRY.test) ⇒ `Array<string>`
 
 
 * * *
