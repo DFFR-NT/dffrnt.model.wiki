@@ -142,7 +142,7 @@ _Designate columns and values of which to `UPDATE`_
 
 | Param | Type | Description |
 | --- | :---: | --- |
-| **sets** | <code>Object.&lt;string,any&gt;</code> | An object of `columns` and the `values` they'll be `SET` to |
+| **sets** | <code>Object&lt;string,any&gt;</code> | An object of `columns` and the `values` they'll be `SET` to |
 
 
 * * *
