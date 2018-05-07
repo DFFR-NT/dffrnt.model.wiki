@@ -56,7 +56,7 @@ _Creates `SQL` queries with integrity in mind_
 
 <a name="new_QRY_new"></a>
 
-### `new QRY(debug<sup>_opt_</sup>)`
+### <code>new QRY(debug<sup>_opt_</sup>)</code>
 Creates an instance of QRY.
 
 
